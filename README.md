@@ -1,0 +1,29 @@
+<p align="center"><img src="assets/header.svg" width="100%" alt="Arthur Kalman Ringler: senior software engineer, real-time 3D, music-driven visuals"></p>
+
+<p align="center">
+Senior software engineer by day: Angular, TypeScript, Node.js.<br>
+Real-time 3D, generative tools and music-driven visuals the rest of the time.
+</p>
+
+## Stack
+
+<p align="center"><img src="assets/skills.svg" width="100%" alt="Front-end: Angular, TypeScript, RxJS, Apollo GraphQL, Playwright, Vite. Back-end: Node.js, NestJS, Express, GraphQL, MySQL. Real-time 3D: three.js, WebGPU, TSL shaders, GLSL, PixiJS, glTF. 3D and generative: Blender, Blender Python, image-to-3D, FLUX, MLX, Python. Audio and VJ: Web Audio, music analysis, VJing, Ableton Live, Serum. Dev tooling: Claude Code skills, plugins and hooks, MCP, Git, CI, Jira and Confluence."></p>
+
+## Projects
+
+<p align="center"><img src="assets/soulz.webp" width="100%" alt="Le Soulz Show: shots of the show, a golden orb in light rays, a head in chains, a violet eye, ink in red"></p>
+
+**Le Soulz Show** &nbsp; `private` `in progress` `three.js WebGPU` `TSL` `Web Audio`<br>
+A VJ show that builds itself on any track, in the browser. The music is analysed (tempo, drops, sections), and a small mercurial character, Soulz, leads the viewer from scene to scene, with cameras and effects cut to the music.
+
+<p align="center"><img src="assets/modeles.webp" width="100%" alt="Four generated models swinging in three.js: a copper diving helmet, a porcelain samurai bust, a pearly deep-sea fish, a salamander with glowing embers"></p>
+
+**[3d-model-skill](https://github.com/arthurkalman-tech/3d-model-skill)** &nbsp; `public` `Python` `Blender` `three.js`<br>
+A Claude Code skill that builds 3D models to a precise brief, from Blender to glTF to three.js. Concept images and image-to-3D run locally on Apple silicon; the models above came out of it, rendered live in the browser.
+
+<p align="center"><img src="assets/toolkit.svg" width="100%" alt="My Claude Code toolkit: a developer cockpit, restack, routeur, pilote-release, pr-reviewer, requete-prod-sure, garde-shell, Jira and Confluence skills, 3d-model-skill"></p>
+
+**Claude Code toolkit** &nbsp; `personal tooling` `plugins` `skills` `MCP`<br>
+The plugins and skills I wrote for my daily work: a developer cockpit that gathers tickets, reviews and sessions, a stacked-PR rebaser, a model router, a release pilot, and a PR reviewer that drafts before it posts.
+
+<p align="center"><img src="assets/footer.svg" width="100%" alt=""></p>

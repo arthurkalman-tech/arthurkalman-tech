@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="My Claude Code toolkit: a developer cockpit, plugins and skills">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09071a"/><stop offset="1" stop-color="#05121a"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff3df2"/><stop offset=".5" stop-color="#9b5cff"/><stop offset="1" stop-color="#29e6ff"/></linearGradient>
+<filter id="g" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>
+.t { font: 800 30px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; letter-spacing: 4px; fill: #fff; }
+.s { font: 600 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #8b93c7; }
+.p { font: 700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #ff3df2; }
+.n { font: 700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+.d { font: 500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #d6d3f5; }
+.row { animation: in 9s ease-in-out infinite; }
+@keyframes in { 0%, 100% { opacity: .78; } 8% { opacity: 1; } 16% { opacity: .78; } }
+.cur { animation: blink 1.6s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style></defs>
+<rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="54" rx="22" fill="#140f2a"/><rect x="0" y="32" width="1200" height="22" fill="#140f2a"/>
+<circle cx="34" cy="27" r="7" fill="#ff5f57"/><circle cx="58" cy="27" r="7" fill="#febc2e"/><circle cx="82" cy="27" r="7" fill="#28c840"/>
+<text class="s" x="600" y="32" text-anchor="middle">~/.claude — my toolkit</text>
+<text class="t" x="64" y="106" filter="url(#g)" style="fill:url(#neon)">CLAUDE CODE TOOLKIT</text>
+<text class="s" x="1136" y="104" text-anchor="end">$ ls plugins skills --mine</text>
+<g class="row" style="animation-delay:0.00s"><text class="p" x="64" y="150">▸</text><text class="n" x="92" y="150" fill="#ff3df2">cockpit</text><text class="d" x="362" y="150">a developer dashboard: tickets, reviews and sessions in one place</text></g><g class="row" style="animation-delay:0.35s"><text class="p" x="64" y="186">▸</text><text class="n" x="92" y="186" fill="#9b5cff">restack</text><text class="d" x="362" y="186">rebases a stack of pull requests, one floor at a time</text></g><g class="row" style="animation-delay:0.70s"><text class="p" x="64" y="222">▸</text><text class="n" x="92" y="222" fill="#29e6ff">routeur</text><text class="d" x="362" y="222">gives each session the model and effort its task needs</text></g><g class="row" style="animation-delay:1.05s"><text class="p" x="64" y="258">▸</text><text class="n" x="92" y="258" fill="#ffc857">pilote-release</text><text class="d" x="362" y="258">release checklist across repositories, read-only</text></g><g class="row" style="animation-delay:1.40s"><text class="p" x="64" y="294">▸</text><text class="n" x="92" y="294" fill="#ff6b9a">pr-reviewer</text><text class="d" x="362" y="294">drafts the whole review, posts only after approval</text></g><g class="row" style="animation-delay:1.75s"><text class="p" x="64" y="330">▸</text><text class="n" x="92" y="330" fill="#5cffb1">requete-prod-sure</text><text class="d" x="362" y="330">runs EXPLAIN on production queries before anyone does</text></g><g class="row" style="animation-delay:2.10s"><text class="p" x="64" y="366">▸</text><text class="n" x="92" y="366" fill="#29e6ff">garde-shell</text><text class="d" x="362" y="366">guards shell commands against zsh traps</text></g><g class="row" style="animation-delay:2.45s"><text class="p" x="64" y="402">▸</text><text class="n" x="92" y="402" fill="#9b5cff">jira · confluence</text><text class="d" x="362" y="402">tickets and docs without leaving the terminal</text></g><g class="row" style="animation-delay:2.80s"><text class="p" x="64" y="438">▸</text><text class="n" x="92" y="438" fill="#ffc857">3d-model-skill</text><text class="d" x="362" y="438">3D models to a precise brief, Blender to three.js (public)</text></g>
+<text class="p" x="64" y="482">$</text><rect class="cur" x="86" y="466" width="11" height="20" fill="#29e6ff"/>
+<rect x="1" y="1" width="1198" height="518" rx="21" fill="none" stroke="url(#neon)" stroke-opacity=".5" stroke-width="2"/>
+</svg>

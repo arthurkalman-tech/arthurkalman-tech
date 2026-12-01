@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-label="">
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3df2" stop-opacity="0"/><stop offset=".2" stop-color="#ff3df2"/>
+      <stop offset=".5" stop-color="#9b5cff"/><stop offset=".8" stop-color="#29e6ff"/><stop offset="1" stop-color="#29e6ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-5%" y="-100%" width="110%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="c"><rect width="1200" height="70"/></clipPath>
+    <style>
+      .w { fill: none; stroke: url(#neon); stroke-width: 2.5; animation: d 16s linear infinite; }
+      @keyframes d { from { transform: translateX(0); } to { transform: translateX(-400px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)" filter="url(#g)">
+    <path class="w" d="M0 35 C 50 10 150 10 200 35 S 350 60 400 35 S 550 10 600 35 S 750 60 800 35 S 950 10 1000 35 S 1150 60 1200 35 S 1350 10 1400 35 S 1550 60 1600 35"/>
+  </g>
+</svg>
