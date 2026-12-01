@@ -1,9 +1,33 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Arthur Kalman Ringler: senior software engineer, real-time 3D, music-driven visuals"></p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Arthur Kalman Ringler: senior full-stack TypeScript engineer, real-time 3D, AI tooling"></p>
 
 <p align="center">
-Senior software engineer by day: Angular, TypeScript, Node.js.<br>
-Real-time 3D, generative tools and music-driven visuals the rest of the time.
+<b>Senior full-stack TypeScript engineer.</b> I build <b>Angular</b> applications and the <b>Node.js</b>, <b>NestJS</b> and <b>GraphQL</b> services behind them,
+then take the browser further: real-time 3D on <b>WebGPU</b> with <b>three.js</b> and <b>TSL</b> shaders, models from <b>Blender</b>,
+visuals driven by music through the <b>Web Audio API</b>, and my own AI developer tooling on <b>Claude Code</b> and <b>MCP</b>.
 </p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Front-end</b><br>
+Large <b>Angular</b> and <b>TypeScript</b> applications: framework upgrades, <b>RxJS</b> and <b>Apollo GraphQL</b> data flows, accessible interfaces, end-to-end tests with <b>Playwright</b>.
+</td>
+<td width="50%" valign="top">
+<b>Back-end</b><br>
+<b>Node.js</b> and <b>NestJS</b> APIs over <b>GraphQL</b> and <b>MySQL</b>: contracts checked across services, production queries reviewed before they run, CI that guards every pull request.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Real-time 3D</b><br>
+<b>three.js</b> on <b>WebGPU</b> with <b>TSL</b> node shaders, <b>Blender</b> and its Python API, <b>glTF</b> pipelines, local image-to-3D, frame budgets measured per item.
+</td>
+<td width="50%" valign="top">
+<b>AI developer tooling</b><br>
+<b>Claude Code</b> skills, plugins and hooks, <b>MCP</b> servers: reviews drafted before they post, releases piloted, stacks of pull requests rebased floor by floor.
+</td>
+</tr>
+</table>
 
 <p><img src="assets/section-stack.svg" width="100%" alt="Stack"></p>
 
