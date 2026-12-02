@@ -18,7 +18,7 @@ A VJ show generated from any track, in the browser: tempo, drops and sections dr
 
 <p align="center"><img src="assets/modeles.webp" width="100%" alt="3d-model-skill: four generated models swinging in three.js: a copper diving helmet, a porcelain samurai bust, a pearly deep-sea fish, a salamander with glowing embers"></p>
 
-**[3d-model-skill](https://github.com/arthurkalman-tech/3d-model-skill)** &nbsp; `public` `built with Claude Code`<br>
+**[3d-model-skill](https://github.com/arthurkalman/3d-model-skill)** &nbsp; `public` `built with Claude Code`<br>
 A Claude Code skill for 3D models: text to concept image to 3D, locally, then Blender, glTF and three.js.
 
 <p align="center"><img src="assets/toolkit.svg" width="100%" alt="My Claude Code toolkit: a developer cockpit, restack, routeur, pilote-release, pr-reviewer, requete-prod-sure, garde-shell, Jira and Confluence skills, 3d-model-skill"></p>
